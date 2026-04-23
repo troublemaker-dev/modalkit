@@ -23,7 +23,7 @@ bitflags = "2.4.2"
 crossterm = "0.28.1"
 intervaltree = { version = "0.2.6" }
 libc = "0.2"
-rand = "0.8.4"
+rand = "0.8.6"
 regex = "^1.5"
 temp-dir = "0.1.11"
 thiserror = "^1.0.37"
